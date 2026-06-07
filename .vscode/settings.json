@@ -1,0 +1,12 @@
+{
+    "vscode-nmake-tools.workspaceBuildDirectories": [],
+    "workbench.editorAssociations": {
+        "*.md": "vscode.markdown.preview.editor"
+    },
+    "chat.tools.terminal.autoApprove": {
+        "/^\\$tools = 'dotnet','python','py','gswin64c','mutool','java'; foreach\\(\\$t in \\$tools\\)\\{ \\$c = Get-Command \\$t -ErrorAction SilentlyContinue; if\\(\\$c\\)\\{ \"\\$t`t\\$\\(\\$c\\.Source\\)\" \\} \\}$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
